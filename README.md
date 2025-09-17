@@ -1,12 +1,36 @@
-# React + Vite
+# 💰 Money Notebook
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Minimalistik **React + Vite** ilovasi – kirim/chiqimlarni yozib borish uchun shaxsiy veb-daftar.  
+📌 **Demo:** [react-simple-notebook.netlify.app](https://react-simple-notebook.netlify.app)
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Xususiyatlar
+- ✅ **Kirim / chiqim qo‘shish** (miqdor, tavsif, sana)
+- ✅ Har bir yozuvni **rang bilan ajratish** (kirim = yashil, chiqim = qizil)
+- ✅ **Balans, umumiy kirim va chiqim**ni avtomatik hisoblash
+- ✅ Ma’lumotlar **localStorage** da saqlanadi – sahifa yangilansa ham o‘chmaydi
+- ✅ Minimalistik dizayn: ikonli input, dark/light fon bilan moslashuvchan
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Texnologiyalar
+- **React 18 + Vite**
+- **Yarn** (package manager)
+- **Lucide React** – ikonlar
+- Vanilla CSS (oddiy, soddalashtirilgan)
+
+---
+
+## 🚀 O‘rnatish va Ishga Tushirish
+
+```bash
+# Reponi klonlash
+git clone https://github.com/<your-username>/money-notebook.git
+cd money-notebook
+
+# Paketlarni o‘rnatish
+yarn install
+
+# Development server
+yarn dev
